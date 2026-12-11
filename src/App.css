@@ -164,7 +164,6 @@
 
 /* =========================
    Quantity Selector
-   Product Card Only
 ========================= */
 
 .card-quantity {
@@ -383,6 +382,167 @@
 
 
 /* =========================
+   Login & Register Pages
+========================= */
+
+.auth-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+.auth-container h2 {
+  text-align: center;
+  color: #312e81;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-form label {
+  color: #1e293b;
+  font-weight: bold;
+  margin-bottom: -8px;
+}
+
+.auth-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.auth-form input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 4px rgba(79, 70, 229, 0.3);
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 13px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.auth-btn:hover {
+  background: #3730a3;
+}
+
+.auth-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #64748b;
+}
+
+.auth-link a {
+  color: #4f46e5;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================
+   Validation Error
+========================= */
+
+.auth-error {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: -10px;
+}
+
+
+/* =========================
+   Success Message
+========================= */
+
+.auth-success {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+
+/* =========================
+   Password Show/Hide
+========================= */
+
+.password-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.password-container input {
+  flex: 1;
+}
+
+/* Checkbox and label in one line */
+
+.show-password {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  width: 100%;
+  margin: 5px 0 15px;
+}
+
+.show-password input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  padding: 0;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.show-password label {
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  font-weight: normal;
+  color: #475569;
+  cursor: pointer;
+}
+
+
+/* =========================
    Responsive Design
 ========================= */
 
@@ -482,6 +642,14 @@
 
   .cart-summary h3 {
     font-size: 20px;
+  }
+
+  .auth-container {
+    padding: 22px;
+  }
+
+  .auth-container h2 {
+    font-size: 24px;
   }
 
 }

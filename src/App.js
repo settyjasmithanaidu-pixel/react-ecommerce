@@ -10,6 +10,8 @@ import {
 import Navbar from "./components/Navbar";
 import Products from "./pages/Products";
 import ProductDetails from "./pages/ProductDetails";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
 
 import "./App.css";
 
@@ -55,20 +57,42 @@ function App() {
 
       <Routes>
 
+        {/* Home Page */}
+
         <Route
           path="/"
           element={<Products addToCart={addToCart} />}
         />
+
+        {/* Products Page */}
 
         <Route
           path="/products"
           element={<Products addToCart={addToCart} />}
         />
 
+        {/* Product Details */}
+
         <Route
           path="/products/:id"
           element={<ProductDetails addToCart={addToCart} />}
         />
+
+        {/* Login Page */}
+
+        <Route
+          path="/login"
+          element={<Login />}
+        />
+
+        {/* Register Page */}
+
+        <Route
+          path="/register"
+          element={<Register />}
+        />
+
+        {/* Cart Page */}
 
         <Route
           path="/cart"
@@ -81,6 +105,7 @@ function App() {
                 <h3>Your Cart Is Empty</h3>
               ) : (
                 <>
+
                   {cartItems.map((item) => (
                     <div className="cart-item" key={item.id}>
 
